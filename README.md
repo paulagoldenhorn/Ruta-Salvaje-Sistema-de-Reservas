@@ -1,4 +1,4 @@
-# Ruta Salvaje - Sistema de reservas**
+# Ruta Salvaje - Sistema de reservas
 
 **Proyecto Integrador de la carrera Certified Tech Developer - Digital House.
 
