@@ -1,12 +1,35 @@
-# **Ruta Salvaje – Sistema de reservas**
+# Ruta Salvaje - Sistema de reservas**
 
-Sistema desarrollado en equipo como Proyecto Integrador de la carrera Certified Tech Developer (Digital House). 
-
-Trabajo realizado siguiendo historias de usuario organizadas en sprints con Scrum.
-
-El backend expone una API REST para una plataforma de reserva de paquetes de experiencias. Cubre la gestión del catálogo de productos, la autenticación de usuarios, las reservas con control de disponibilidad por fechas, las valoraciones y el envío de notificaciones por email.
+**Proyecto Integrador de la carrera Certified Tech Developer - Digital House.
 
 [Video demostrativo del sitio web (YouTube)](https://youtu.be/Uv0zT3bsGfo?si=ejvpVPINYe7DpIsm)
+
+## Descripción
+El backend expone una API REST para una plataforma de reserva de paquetes de experiencias. Cubre la gestión del catálogo de productos, la autenticación de usuarios, las reservas con control de disponibilidad por fechas, las valoraciones y el envío de notificaciones por email.
+
+El trabajo fue realizado en equipo siguiendo historias de usuario organizadas en sprints con Scrum.
+
+## Tabla de contenidos
+1. [El equipo](#el-equipo)
+2. [Stack tecnológico](#stack-tecnológico)
+3. [Funcionalidades](#funcionalidades)
+4. [Modelo de datos](#modelo-de-datos)
+5. [Endpoints](#endpoints)
+6. [Seguridad y permisos](#seguridad-y-permisos)
+
+## El equipo
+**Backend y Base de Datos**
+- Tomás Davite
+- Gabriel Olivos
+- Paula Goldenhorn
+
+**Frontend y UX/UI**
+- Leandro Martinez
+- Pablo Nicolás Merino
+- Leonardo Cerda
+- Magalí Orellana
+- Matías Stewart Usher
+- Milagros Castro
 
 ## Estructura del repositorio
 ```
@@ -15,32 +38,6 @@ El backend expone una API REST para una plataforma de reserva de paquetes de exp
 ├── Testing manual/                 # Planillas de casos de prueba
 └── PRESENTACION_DEMO.pdf           # Presentación del proyecto para la Demo
 ```
-
-## Tabla de contenidos
-
-1. [El equipo](#el-equipo)
-2. [Stack tecnológico](#stack-tecnológico)
-3. [Funcionalidades](#funcionalidades)
-4. [Modelo de datos](#modelo-de-datos)
-5. [Endpoints](#endpoints)
-6. [Seguridad y permisos](#seguridad-y-permisos)
-
-## El Equipo
-
-**Backend y Base de Datos**
-
-- Paula Goldenhorn
-- Tomás Davite
-- Gabriel Olivos
-
-**Frontend y UX/UI**
-
-- Leandro Martinez
-- Pablo Nicolás Merino
-- Leonardo Cerda
-- Magalí Orellana
-- Matías Stewart Usher
-- Milagros Castro
 
 ## Stack tecnológico
 
