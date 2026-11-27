@@ -1,11 +1,11 @@
 # Ruta Salvaje - Sistema de reservas
 
-**Proyecto Integrador de la carrera Certified Tech Developer - Digital House.
+**Proyecto Integrador de la carrera Certified Tech Developer - Digital House.**
 
 [Video demostrativo del sitio web (YouTube)](https://youtu.be/Uv0zT3bsGfo?si=ejvpVPINYe7DpIsm)
 
-## Descripción
-El backend expone una API REST para una plataforma de reserva de paquetes de experiencias. Cubre la gestión del catálogo de productos, la autenticación de usuarios, las reservas con control de disponibilidad por fechas, las valoraciones y el envío de notificaciones por email.
+## Descripción del Backend
+El Backend expone una API REST para una plataforma de reserva de paquetes de experiencias. Cubre la gestión del catálogo de productos, la autenticación de usuarios, las reservas con control de disponibilidad por fechas, las valoraciones y el envío de notificaciones por email.
 
 El trabajo fue realizado en equipo siguiendo historias de usuario organizadas en sprints con Scrum.
 
